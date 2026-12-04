@@ -1,0 +1,211 @@
+
+:root{
+    --main-pageBackground: #F5F3FF;
+    --card-bg: #FFFFFF;
+    --small-card-bg: #FFFFFF;
+    --nav-bar-bg: #FFFFFF;
+    --date-bg: #FDF1E3;
+    --status-bg: #405766;
+    --big-card-bg: #193D50;
+    --big-card-text: #DCE9EF;
+    --courseType-bg: #EDE9FE;
+    --light-bg: #EDE9FE;
+
+    --card-border: #DDD6FE;
+    --split-line: #DCE4E9;
+    --date-text: #8A4B0F;
+    --secondary-descriptipn-text: #6B6475;
+    --dashed-border: #B8C7CF;
+    --main-text: #6D28D9;
+    --sub-text: #241B35;
+    --welcoming-border: #C4E2DD;
+    --course-cssText: #92400E;
+    --course--htmlText: #1D4ED8;
+    --course-htmlBg: #D8EAFE;
+    --course-cssBg: #FEF3C7;
+    --course-html-css-text: #166534;
+    --course-html-css-bg: #DCFCE7;
+    --course-gridText: #5B21B6;
+}
+html{
+font-family: 'Tajawal', sans-serif;
+}
+body{
+    margin: 0;
+    background-color: var(--main-pageBackground);
+    color: var(--main-text);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, p{
+    margin: 0;
+}
+
+button{
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.nav-bar{
+    width: 100%;
+    background-color: var(--nav-bar-bg);
+    border-bottom: 1px solid var(--card-border);
+}
+.nav-inner{
+    width: 92%;
+    max-width: 1080px;
+    margin-inline: auto;
+    padding-block: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    box-sizing: border-box;
+}
+.nav1 h2{
+    font-size: 20px;
+    color: var(--sub-text);
+}
+.intro{
+    margin-block:30px;
+    grid-column: span 3;
+}
+.parent{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:24px;
+    width: 92%;
+    max-width: 1080px;
+    margin-inline: auto;
+}
+.notebook, .backpack, .table-lamp{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 14px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.backpack{
+    position: relative;
+    bottom:14px;
+    border: 2px solid var(--main-text);
+}
+.notebook>h2{
+color: var(--sub-text);
+}
+.backpack>h2{
+color: var(--sub-text);
+}
+.table-lamp>h2{
+color: var(--sub-text);
+}
+.notebook>p{
+color: var(--secondary-descriptipn-text);
+}
+.backpack>p{
+color: var(--secondary-descriptipn-text);
+}
+.table-lamp>p{
+color: var(--secondary-descriptipn-text);
+}
+
+.product-desc{
+    color: var(--secondary-descriptipn-text);
+    box-sizing: border-box;
+    border: 1px solid var(--card-border);
+    padding: 10px;
+    overflow: auto;
+    height: 116px;
+    border-radius: 10px;
+}
+
+.top1, .top2, .top3{
+    background-color: var(--light-bg);
+    border-radius: 20px;
+    color: var(--main-text);
+    font-weight: bold;
+    width: 100px;
+    text-align: center;
+    align-self: flex-end;
+}
+.top1{ width: 100px;}
+.top2{ width: 130px;}
+.top3{width: 70px;}
+
+.card-num{
+    background-color: var(--light-bg);
+    border-radius: 15px;
+    color: var(--main-text);
+    font-weight: bolder;
+    padding:5px;
+    width: 50px;
+    text-align: center;
+    font-size: 30px;
+}
+.price{
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+}
+.price h2{
+    font-size: 30px;
+}
+ 
+.shop-slowly{
+    grid-column: span 3;
+    background-color: var(--light-bg);
+    padding: 15px;
+    border-radius: 15px;
+    color: var(--sub-text);
+}
+.shop-slowly p{
+    color: var(--secondary-descriptipn-text);
+}
+.add-to-cart{
+    background-color: var(--main-text);
+    color: var(--card-bg);
+    border-radius: 10px;
+    border: 1px solid;
+    padding: 10px;
+}
+.footer{
+    width: 100%;
+    border-top: 1px solid var(--card-border);
+    color: var(--secondary-descriptipn-text);
+    font-size: 14px;
+    margin-top: 50px;
+}
+.footer-inner{
+    width: 92%;
+    max-width: 1080px;
+    margin-inline: auto;
+    padding-block: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+
+html{
+    font-family: 'Tajawal', sans-serif;
+}
+@media (max-width: 800px){
+    .parent{
+        grid-template-columns: 1fr;
+    }
+    .intro,
+    .shop-slowly{
+        grid-column: auto;  
+    }
+}
