@@ -1,0 +1,8 @@
+change .booking class position from static to relative because child's position is absolute
+add position relative to class (eyebrow) and margin-top:40px; so it doesnt stick to the top of the card
+change the footer padding from padding-botto:100pxl to padding:20px; because there was too much spave between the page's bottom and the footer
+help button position changed to fixed instead of absolute because fixed keeps the element in its place no matter whether u are scrolling or not
+switch between z-index:1 and z-index:2 in classes urgent and routine 
+added display:flex to class request and flex-direction:column and edited the height to 280 and added over-flow;auto so that the box becomes scrollable 
+added to requests-title top:0 to determine the sticking position
+remove width from event-row and add over-flow:auto and add flex: 0 0 270; to class (event) after increasing the width of the evenets so that they overflow the box and it becomes sccrollable 

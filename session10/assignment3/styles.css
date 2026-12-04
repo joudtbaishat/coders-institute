@@ -1,0 +1,167 @@
+.booking {
+  position:relative;
+  padding-top:12px;
+}
+.brandbar{
+  position: sticky;
+  top: 0;
+  z-index: 4;
+}
+.badge {
+  position: absolute;
+  box-sizing: border-box;
+  inset-inline-start: 250px;
+  padding:3px 10px;
+  border-radius:20px;
+  background:var(--soft);
+  color:var(--accent);
+  font-size:12px;
+}
+.eyebrow{
+  position: relative;
+margin-top: 40px;
+}
+.booking-count {
+  font-size:32px;
+  color:var(--accent);
+  font-weight:bold;
+}
+
+.booking-count span {
+  font-size:14px;
+  margin-inline-start:8px;
+}
+
+.intro-note {
+  position:static;
+  top:8px;
+  margin-bottom:8px;
+  color:var(--muted);
+}
+
+.notice-stage {
+  position:relative;
+  height:175px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:white;
+}
+
+.notice {
+  position:absolute;
+  width:220px;
+  height:100px;
+  padding:14px;
+  border-radius:10px;
+}
+
+.urgent {
+  top:14px;
+  right:14px;
+  z-index:2;
+  background:#FEF3C7;
+  color:#92400E;
+}
+
+.routine {
+  top:55px;
+  right:65px;
+  z-index:1;
+  background:var(--soft);
+  padding-top:60px;
+  height:105px;
+  font-size:13px;
+}
+
+.notice p {
+  font-size:12px;
+  margin:0;
+}
+
+.requests {
+  display: flex;
+  flex-direction: column;
+  height:280px;
+  overflow:hidden;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:12px;
+  overflow: auto;
+}
+
+.requests-title {
+  position:sticky;
+  top: 0;
+  z-index: 1;
+  background:var(--accent);
+  color:white;
+  padding:12px 18px;
+  margin:0;
+}
+
+.request {
+  padding:16px 18px;
+  border-bottom:1px solid var(--line);
+  height: 280px;
+
+}
+
+.request p {
+  color:var(--muted);
+  margin:5px 0 0;
+  font-size:14px;
+}
+
+.event-scroll {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px;
+}
+
+.event-row {
+  display:flex;
+  gap:12px;
+  overflow: auto;
+}
+
+.event {
+   flex: 0 0 270px;
+   
+  width:270px;
+  padding:20px 12px;
+  border-radius:8px;
+  background:var(--soft);
+  text-align:center;
+  font-size:14px;
+}
+
+.help-link {
+  position:fixed;
+  bottom:20px;
+  inset-inline-end:20px;
+  padding:10px 20px;
+  background:var(--accent);
+  color:white;
+  border-radius:30px;
+  text-decoration:none;
+  z-index:5;
+}
+
+.footer {
+  padding:20px;
+}
+
+@media(max-width:600px) {
+  .cards {
+    display: grid;
+    grid-template-columns:1fr;
+    gap: 15px;
+  }
+  .booking {
+    min-width:0;
+  }
+  .notice-stage {
+    width:100%;
+  }
+}
