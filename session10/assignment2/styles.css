@@ -1,0 +1,236 @@
+
+:root{
+    --main-pageBackground: #F1F7F6;
+    --card-bg: #FFFFFF;
+    --small-card-bg: #FFFFFF;
+    --nav-bar-bg: #FFFFFF;
+    --date-bg: #FDF1E3;
+    --status-bg: #405766;
+    --big-card-bg: #193D50;
+    --big-card-text: #DCE9EF;
+    --courseType-bg: #EDE9FE;
+    --light-bg: #DDF3EE;
+
+    --card-border: #CFE3DF;
+    --split-line: #DCE4E9;
+    --date-text: #8A4B0F;
+    --secondary-descriptipn-text: #587472;
+    --dashed-border: #B8C7CF;
+    --main-text: #0F766E;
+    --sub-text: #163A3B;
+    --welcoming-border: #C4E2DD;
+    --course-cssText: #92400E;
+    --course--htmlText: #1D4ED8;
+    --course-htmlBg: #D8EAFE;
+    --course-cssBg: #FEF3C7;
+    --course-html-css-text: #166534;
+    --course-html-css-bg: #DCFCE7;
+    --course-gridText: #5B21B6;
+}
+html{
+font-family: 'Tajawal', sans-serif;
+}
+body{
+    margin: 0;
+    background-color: var(--main-pageBackground);
+    color: var(--main-text);
+    font-size: 16px;
+    line-height: 1.7;
+    font-family: 'Tajawal', sans-serif;
+
+}
+
+h1, h2, h3, h4, p{
+    margin: 0;
+}
+
+
+.nav-bar{
+    position: sticky;
+    z-index: 2;
+    top:0;
+    width: 100%;
+    background-color: var(--nav-bar-bg);
+    border-bottom: 1px solid var(--card-border);
+}
+.nav-inner{
+    width: 92%;
+    max-width: 1080px;
+    margin-inline: auto;
+    padding-block: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    box-sizing: border-box;
+}
+.nav1 h2{
+    font-size: 20px;
+    color: var(--sub-text);
+}
+.nav2{
+    color: var(--sub-text);
+}
+.intro{
+    margin-block:30px;
+    grid-column: span 3;
+    
+}
+.intro p{
+    color: var(--secondary-descriptipn-text);
+}
+.intro h1{
+    color: var(--sub-text)
+}
+.parent{
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 92%;
+    max-width: 1080px;
+    margin-inline: auto;
+    flex-wrap: wrap;
+}
+.schedule{
+    background-color: var(--card-bg);
+    border-radius: 14px;
+    overflow: hidden;
+    height: 300px;
+    overflow-y: auto;
+}
+
+.today{
+    position:sticky;
+    top: 0;
+    z-index: 1;
+    background-color: var(--main-text);
+    color: var(--card-bg);
+    font-size: 20px;
+    font-weight: 800;
+    padding: 14px 20px;
+}
+
+.row{
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 5px;
+    border-inline: 2px solid var(--card-border);   
+    padding: 14px 20px;
+    border-bottom: 2px solid var(--split-line);
+}
+
+.row:last-child{
+    border-bottom: 2px solid var(--card-border);   
+        border-radius: 0 0 14px 14px;
+
+}
+
+.time{
+    color: var(--main-text);
+    font-weight: 800;
+    font-size: 17px;
+}
+
+.row h4{
+    color: var(--sub-text);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.row p{
+    color: var(--secondary-descriptipn-text);
+    font-size: 13px;
+    margin-top: 4px;
+}
+.sponsers{
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+    gap: 15px;
+    background-color: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 14px;
+    padding: 15px;
+    overflow: auto;
+    width: 100%;
+    max-width: 1218px;
+    box-sizing: border-box;
+}
+.comp{
+    padding: 20px;
+    border-radius: 15px;
+    background-color: var(--light-bg);
+    width: 100px;
+    text-align: center;
+
+}
+.footer{
+    width: 100%;
+    border-top: 1px solid var(--card-border);
+    color: var(--secondary-descriptipn-text);
+    font-size: 14px;
+    margin-top: 50px;
+}
+.footer-inner{
+    width: 92%;
+    max-width: 1080px;
+    margin-inline: auto;
+    padding-block: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    box-sizing: border-box;
+}
+.help{
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    background-color: var(--main-text);
+    color: var(--card-bg);
+    border-radius: 25px;
+    width: 100px;
+    border: 1px solid var(--main-text);
+    font-size: 17px;
+    padding: 10px;
+    font-family:'Tajawal', sans-serif; 
+    text-align: center;
+    text-decoration: none;
+
+}
+.attend{
+    background-color: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 14px;
+    color: var(--secondary-descriptipn-text);
+    padding: 15px;
+}
+.attend h1{
+    color: var(--sub-text);
+}
+.support{
+     background-color: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 14px;
+    color: var(--secondary-descriptipn-text);
+    padding: 15px;
+}
+.support h1{
+        color: var(--sub-text);
+
+}
+html{
+    font-family: 'Tajawal', sans-serif;
+        scroll-behavior: smooth;
+
+}
+@media (max-width: 800px){
+    .parent{
+        grid-template-columns: 1fr;
+    }
+    .schedule,
+    .attend, .support{
+        grid-column: auto;  
+    }
+}
